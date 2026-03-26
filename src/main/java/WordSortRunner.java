@@ -10,6 +10,11 @@ public class WordSortRunner
 	public static void main(String args[])
 	{
 		WordSort ws = new WordSort("abc ABC 12321 fred alexander");
+		WordSort wD = new WordSort( "a zebra friendly acrobactics 435 TONER PRinTeR");
+		WordSort wf = new WordSort( "b x 4 r s y $");
+		WordSort wr = new WordSort( "123 ABC abc 034 dog cat sally sue bob 2a2");
+		
+		System.out.println(ws);
 		//...
 		
 		
