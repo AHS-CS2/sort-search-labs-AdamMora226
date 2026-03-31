@@ -10,16 +10,29 @@ public class WordSortTwo {
 	private String[] wordRay;
 
 	public WordSortTwo(String sentence) {
+		setWords(sentence);
 	}
 
 	public void setWords(String sentence) {
+		wordRay = sentence.split("  ");
 	}
 
 	public void sort() {
+		Arrays.sort(wordRay);
 	}
 
 	public String toString() {
 		String output = "";
-		return output + "\n\n";
+
+		//loop
+			//Add to output string
+			//use variable in for to track position
+			//"word " + i + " :: " + array[i] + newline
+
+			for(int i = 0; i < wordRay.length; i++)
+			{
+			 output = ("word " + i + " :: " + wordRay[i] + "\n");
+			}
+		return output +"\n\n";
 	}
 }
